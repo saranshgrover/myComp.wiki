@@ -3,7 +3,7 @@
 
 ## Goals/Motivation
 
-my main motivation to create myComp was the large amounts of inconvenience competitors and organizers face when trying to convey simple competition information. Here are some cases I am trying to solve with myComp
+My main motivation to create myComp was the large amounts of inconvenience competitors and organizers face when trying to convey simple competition information. Here are some cases I am trying to solve with myComp
 
 * Most people use groupifier to create scorecards & group assignments - and it works great. But to share them, we have to send an email with a pdf of the groups for all competitors?!
 * At competitions, only the main organizers know if they're running behind schedule and competitors have no way to find out except hope that the organizers mention it and they hear it or wait until the next group gets called and then figure it out themselves. There isn't any accountability on live scheduling.
